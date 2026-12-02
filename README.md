@@ -48,3 +48,6 @@ Both designs replace Section 05 with a continuous sample activity workflow: conn
 
 ### Brand icon refinement
 Replaced placeholder characters and simplified social marks in Community Intelligence, OneContent Hub and Platform Integrations. SVG vector outlines extracted from the installed Simple Icons and Font Awesome 5 Brands collections (https://simpleicons.org/ and https://fontawesome.com/). Brand colors applied locally; Google G uses a four-color vector; Bing legacy mark and existing Google product-specific icons are unchanged. No runtime icon CDN or font files required. All platform trademarks belong to their respective owners.
+
+## Section progress strips
+Removed the visible bottom progress strips in both designs with a scoped CSS override. Existing animation hooks, stage controls and the right-side journey rail are retained.
