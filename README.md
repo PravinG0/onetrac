@@ -29,3 +29,15 @@ Both designs: increased padding and row/column spacing for source and channel ca
 
 ## Community Intelligence update
 Restored four scroll stages from the supplied HTML, light neutral palette, shared navigation and stage controls. Informational popups remain disabled. Short screens and reduced motion use manual stage controls.
+
+## Design 1 — Intelligence workflow hero
+Google Ads, Meta Ads, GA4 and community/search signals feed OneTrac; Sophia AI is the intelligence layer, with briefing, marketing insights and lead opportunities. CRM, Content Hub, mail and alerts are action workflows. Four scroll stages: Connect, Understand, Discover, Act. Mobile/short screens and reduced motion use selectable stages. The diagram illustrates product capabilities; no live data processing. Design 2 and all ten shared sections are unchanged.
+
+## Sophia portrait update
+Both website designs embed the supplied 800 × 800 JPEG directly as the shared Sophia image asset. The same image is used by the hero, main portrait and all briefing/insight avatars. Layout, styles and JavaScript behavior are unchanged.
+
+## Section 11 — light theme
+Both designs retain their original hero and other sections. The final demo section uses the shared light-gray background, white cards and form, purple logo, light globe and pedestal, and existing animation. The form remains a frontend preview.
+
+## Final CTA — localized dark animation panel
+Both designs restore the dark globe, pedestal, orbit and particle styling within a rounded navy animation panel. The heading, section background, demo form and footer retain their existing styling.
