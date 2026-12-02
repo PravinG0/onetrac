@@ -51,3 +51,6 @@ Replaced placeholder characters and simplified social marks in Community Intelli
 
 ## Section progress strips
 Removed the visible bottom progress strips in both designs with a scoped CSS override. Existing animation hooks, stage controls and the right-side journey rail are retained.
+
+## Sophia portrait update
+Replaced the shared Sophia asset with the supplied original 1024 × 1041 PNG. All seven instances per design (including Community Intelligence’s dynamically assigned image) use the new asset. No website CSS, markup or behavior changed. Selector screenshots refreshed.
