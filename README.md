@@ -41,3 +41,10 @@ Both designs retain their original hero and other sections. The final demo secti
 
 ## Final CTA — localized dark animation panel
 Both designs restore the dark globe, pedestal, orbit and particle styling within a rounded navy animation panel. The heading, section background, demo form and footer retain their existing styling.
+
+
+## Notifications & Alerts — Signal Center
+Both designs replace Section 05 with a continuous sample activity workflow: connected sources, OneTrac signal routing, notifications and alerts. No sticky scrolling or popups. Pause/replay controls, offscreen suspension and reduced-motion support. Sample events are illustrative, not real integrations. Other sections unchanged.
+
+### Brand icon refinement
+Replaced placeholder characters and simplified social marks in Community Intelligence, OneContent Hub and Platform Integrations. SVG vector outlines extracted from the installed Simple Icons and Font Awesome 5 Brands collections (https://simpleicons.org/ and https://fontawesome.com/). Brand colors applied locally; Google G uses a four-color vector; Bing legacy mark and existing Google product-specific icons are unchanged. No runtime icon CDN or font files required. All platform trademarks belong to their respective owners.
